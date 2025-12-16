@@ -1,0 +1,28 @@
+<p>Who Are You?</p>
+
+<p-carousel [value]="homies" [numVisible]="3" [numScroll]="3" [circular]="false"
+	[responsiveOptions]="responsiveOptions">
+	<ng-template let-homie #item>
+		<div class="border border-surface rounded-border m-2 p-4">
+			<div class="mb-4">
+				<div class="relative mx-auto">
+					<img src="https://media.newyorker.com/photos/59095bb86552fa0be682d9d0/master/pass/Monkey-Selfie.jpg"
+						[alt]="homie.name" class="w-full rounded-border" />
+					<p-tag [value]="homie.nickName" [severity]="'secondary'" class="absolute dark:!bg-surface-900"
+						[ngStyle]="{ 'left.px': 5, 'top.px': 5 }" />
+				</div>
+			</div>
+			<div class="mb-4 font-medium">{{ homie.name }}</div>
+			<!-- <div class="flex justify-between items-center">
+                <div class="mt-0 font-semibold text-xl">{{ '$' + product.price }}</div>
+                <span>
+                    <p-button icon="pi pi-heart" severity="secondary" [outlined]="true" />
+                    <p-button icon="pi pi-shopping-cart" styleClass="ml-2" />
+                </span>
+            </div> -->
+		</div>
+	</ng-template>
+</p-carousel>
+
+<img src="https://media.newyorker.com/photos/59095bb86552fa0be682d9d0/master/pass/Monkey-Selfie.jpg"
+	alt="Description of image">
